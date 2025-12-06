@@ -96,5 +96,10 @@
     "1945-11-02",
     "1946-05-07",
     "1947-09-10"
+  ],
+  "questions_typiques": [
+    "Quelles modifications réglementaires sont introduites ?",
+    "Quelle est la date d'entrée en vigueur ?",
+    "Quels articles du code sont concernés ?"
   ]
 }

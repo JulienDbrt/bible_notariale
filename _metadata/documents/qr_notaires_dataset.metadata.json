@@ -48,5 +48,10 @@
     "base de connaissances",
     "formation",
     "documentation"
+  ],
+  "questions_typiques": [
+    "Quelles sont les recommandations principales de ce guide ?",
+    "Comment appliquer ces bonnes pratiques au quotidien ?",
+    "Quels sont les points de vigilance à retenir ?"
   ]
 }

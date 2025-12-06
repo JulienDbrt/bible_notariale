@@ -55,5 +55,10 @@
     "2022-06-06",
     "2022-06-12",
     "2022-06-27"
+  ],
+  "questions_typiques": [
+    "Quelles sont les actualités juridiques importantes de ce numéro ?",
+    "Y a-t-il des alertes ou points de vigilance pour les notaires ?",
+    "Quelles sont les échéances mentionnées ?"
   ]
 }

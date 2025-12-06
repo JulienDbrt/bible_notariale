@@ -96,5 +96,11 @@
     "montants_euros": [
       "15,47"
     ]
-  }
+  },
+  "questions_typiques": [
+    "Quels articles de la convention collective sont modifiés ?",
+    "Quel impact sur les conditions de travail des salariés ?",
+    "À partir de quand cet avenant s'applique-t-il ?",
+    "Quelles sont les nouvelles grilles de salaires ?"
+  ]
 }

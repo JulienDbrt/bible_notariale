@@ -116,5 +116,10 @@
     "2018-05-22",
     "2024-01-29",
     "2024-01-31"
+  ],
+  "questions_typiques": [
+    "Quelles sont les recommandations principales de ce guide ?",
+    "Comment appliquer ces bonnes pratiques au quotidien ?",
+    "Quels sont les points de vigilance à retenir ?"
   ]
 }

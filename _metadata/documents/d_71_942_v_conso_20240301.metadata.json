@@ -85,5 +85,10 @@
     "1966-11-29",
     "1967-10-02",
     "1971-11-26"
+  ],
+  "questions_typiques": [
+    "Quelles modifications réglementaires sont introduites ?",
+    "Quelle est la date d'entrée en vigueur ?",
+    "Quels articles du code sont concernés ?"
   ]
 }

@@ -84,5 +84,10 @@
     "2022-04-30",
     "2022-06-17",
     "2022-07-04"
+  ],
+  "questions_typiques": [
+    "Quelles sont les actualités juridiques importantes de ce numéro ?",
+    "Y a-t-il des alertes ou points de vigilance pour les notaires ?",
+    "Quelles sont les échéances mentionnées ?"
   ]
 }

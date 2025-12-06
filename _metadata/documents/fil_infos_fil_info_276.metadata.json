@@ -92,5 +92,10 @@
     "2021-12-16",
     "2022-12-15",
     "2023-01-25"
+  ],
+  "questions_typiques": [
+    "Quelles sont les actualités juridiques importantes de ce numéro ?",
+    "Y a-t-il des alertes ou points de vigilance pour les notaires ?",
+    "Quelles sont les échéances mentionnées ?"
   ]
 }

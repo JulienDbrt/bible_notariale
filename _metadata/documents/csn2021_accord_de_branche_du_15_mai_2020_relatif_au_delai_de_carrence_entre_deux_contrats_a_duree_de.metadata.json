@@ -73,5 +73,10 @@
     "2001-06-08",
     "2015-02-19",
     "2020-05-15"
+  ],
+  "questions_typiques": [
+    "Quelles sont les nouvelles dispositions négociées ?",
+    "Qui sont les parties signataires de cet accord ?",
+    "Quelle est la durée de validité de cet accord ?"
   ]
 }

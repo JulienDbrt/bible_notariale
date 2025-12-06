@@ -120,5 +120,10 @@
     "montants_euros": [
       "45000"
     ]
-  }
+  },
+  "questions_typiques": [
+    "Quelles modifications réglementaires sont introduites ?",
+    "Quelle est la date d'entrée en vigueur ?",
+    "Quels articles du code sont concernés ?"
+  ]
 }

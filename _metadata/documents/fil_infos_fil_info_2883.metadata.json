@@ -93,5 +93,11 @@
     "2024-12-01",
     "2025-01-31",
     "2025-04-30"
+  ],
+  "questions_typiques": [
+    "Quelles sont les actualités juridiques importantes de ce numéro ?",
+    "Y a-t-il des alertes ou points de vigilance pour les notaires ?",
+    "Quelles sont les échéances mentionnées ?",
+    "Comment financer cette formation ?"
   ]
 }

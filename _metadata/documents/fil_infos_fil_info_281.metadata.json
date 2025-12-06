@@ -104,5 +104,11 @@
     "2023-03-19",
     "2023-07-13",
     "2023-09-29"
+  ],
+  "questions_typiques": [
+    "Quelles sont les actualités juridiques importantes de ce numéro ?",
+    "Y a-t-il des alertes ou points de vigilance pour les notaires ?",
+    "Quelles sont les échéances mentionnées ?",
+    "Quelles mesures de sécurité sont requises ?"
   ]
 }
