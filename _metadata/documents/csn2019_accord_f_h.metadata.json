@@ -124,5 +124,10 @@
     "2018-06-14",
     "2018-09-05",
     "2019-04-18"
+  ],
+  "questions_typiques": [
+    "Quelles sont les nouvelles dispositions négociées ?",
+    "Qui sont les parties signataires de cet accord ?",
+    "Quelle est la durée de validité de cet accord ?"
   ]
 }

@@ -46,5 +46,10 @@
     "expertise notariale",
     "recherche juridique",
     "doctrine"
+  ],
+  "questions_typiques": [
+    "Quelles sont les recommandations principales de ce guide ?",
+    "Comment appliquer ces bonnes pratiques au quotidien ?",
+    "Quels sont les points de vigilance à retenir ?"
   ]
 }

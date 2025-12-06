@@ -129,5 +129,10 @@
   "dates_mentionnees": [
     "2001-06-08",
     "2021-12-16"
+  ],
+  "questions_typiques": [
+    "Quelles sont les nouvelles dispositions négociées ?",
+    "Qui sont les parties signataires de cet accord ?",
+    "Quelle est la durée de validité de cet accord ?"
   ]
 }

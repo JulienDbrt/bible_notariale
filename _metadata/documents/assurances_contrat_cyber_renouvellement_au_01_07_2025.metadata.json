@@ -46,5 +46,11 @@
     "cyber-risques",
     "protection données",
     "responsabilité civile"
+  ],
+  "questions_typiques": [
+    "Quelles garanties sont couvertes par ce contrat ?",
+    "Quels sont les montants de franchise ?",
+    "Comment déclarer un sinistre ?",
+    "Quelles mesures de sécurité sont requises ?"
   ]
 }

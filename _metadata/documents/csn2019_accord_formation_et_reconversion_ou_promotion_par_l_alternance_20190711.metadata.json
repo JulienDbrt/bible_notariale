@@ -100,5 +100,11 @@
     "2018-09-05",
     "2018-12-20",
     "2019-03-13"
+  ],
+  "questions_typiques": [
+    "Quelles sont les nouvelles dispositions négociées ?",
+    "Qui sont les parties signataires de cet accord ?",
+    "Quelle est la durée de validité de cet accord ?",
+    "Comment financer cette formation ?"
   ]
 }

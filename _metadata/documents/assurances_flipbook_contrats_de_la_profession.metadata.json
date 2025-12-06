@@ -63,5 +63,10 @@
     "cybersécurité",
     "formation professionnelle",
     "prévoyance"
+  ],
+  "questions_typiques": [
+    "Quelles garanties sont couvertes par ce contrat ?",
+    "Quels sont les montants de franchise ?",
+    "Comment déclarer un sinistre ?"
   ]
 }

@@ -65,5 +65,10 @@
     "instructions professionnelles",
     "réglementation notariale",
     "transactions immobilières"
+  ],
+  "questions_typiques": [
+    "Quelles sont les obligations de vigilance ?",
+    "Comment mettre en place les procédures internes ?",
+    "Quels contrôles effectuer ?"
   ]
 }

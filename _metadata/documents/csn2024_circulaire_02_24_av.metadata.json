@@ -76,5 +76,10 @@
   "dates_mentionnees": [
     "2024-01-22",
     "2024-05-31"
+  ],
+  "questions_typiques": [
+    "Quelles sont les nouvelles obligations introduites par cette circulaire ?",
+    "À quelle date cette circulaire entre-t-elle en vigueur ?",
+    "Quels offices sont concernés par ces instructions ?"
   ]
 }

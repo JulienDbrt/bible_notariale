@@ -94,5 +94,10 @@
     "2024-10-10",
     "2024-10-11",
     "2024-10-12"
+  ],
+  "questions_typiques": [
+    "Quelles modifications réglementaires sont introduites ?",
+    "Quelle est la date d'entrée en vigueur ?",
+    "Quels articles du code sont concernés ?"
   ]
 }

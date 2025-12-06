@@ -43,5 +43,10 @@
   "mots_cles": [
     "observatoire",
     "transactions immobilières"
+  ],
+  "questions_typiques": [
+    "Quelles sont les tendances du marché immobilier ?",
+    "Quels indicateurs sont suivis ?",
+    "Comment interpréter ces données pour mon secteur ?"
   ]
 }
